@@ -1,6 +1,6 @@
 (function () {
   const APPS_SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbycDStLkwi6FpPEO3TyvPNIgagxBamVwzBaPc2Q0wGOvXhV7SBHWW6BwDsfxTHhokZpZg/exec";
+    "https://script.google.com/macros/s/AKfycbztFERegzbYRLR_S9LA3qR3wmE0dBWd5d7TWsmGkbVDTe6-aeCYXLmoxSKbNRckPGrZzQ/exec";
 
   const state = {
     lang: "en",
